@@ -1,10 +1,12 @@
+
+
 # entity-generator
 
 `entity-generator` is a command-line tool that reads your Prisma schema file and automatically generates TypeScript classes for mappers, entities, and repositories. This tool is designed to streamline the process of setting up a structured data layer in your TypeScript applications, saving time and reducing the need for repetitive coding.
 
 ## Features
 
-- Parses your Prisma schema file.
+- Parses your Prisma schema file from the `prisma` directory.
 - Generates TypeScript classes for:
   - **Mapper**: Handles data transformations.
   - **Entity**: Represents your data models.
